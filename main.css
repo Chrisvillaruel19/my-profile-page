@@ -1,0 +1,109 @@
+/* Reset some defaults */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ddd;
+}
+
+/* Container for the whole app */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header styling */
+h1 {
+  width: 100%;
+  background-color: #0d1117;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin: 0;
+  display: block;
+}
+
+/* Profile container */
+.profile {
+  margin: 40px auto;
+  background-color: white;
+  border-radius: 10px;
+  width: 420px;       /* slightly bigger */
+  padding: 30px 25px; /* more padding */
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Profile picture styling */
+.profile-picture img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 3px solid black;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* About Me styling */
+.about-me p {
+  font-size: 15px;   /* comfortable size */
+  margin: 7px 0;
+}
+
+/* Skills list */
+.skills ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 15px 0;
+  padding: 0;
+}
+
+.skills ul li {
+  background-color: #eee;
+  border-radius: 6px;
+  padding: 7px 11px;
+  font-size: 13px;  /* readable size */
+  font-weight: 600;
+}
+
+/* Facebook button link wrapper */
+a.fb-button {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+/* Actual button styling */
+.fb-button {
+  background-color: #1669f2;
+  color: white;
+  padding: 9px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;  /* comfortable button font */
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.fb-button:hover {
+  background-color: #0b49c6;
+}
+
+/* Footer styling */
+footer {
+  width: 100%;
+  background-color: #0d1117;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: auto;
+  font-size: 14px;
+}
